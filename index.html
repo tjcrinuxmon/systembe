@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261210e" />
 </head>
 <body>
   <!-- ===== Header ===== -->
@@ -24,11 +24,12 @@
 
       <nav class="nav" id="nav">
         <a href="#top" class="nav__link">Inicio</a>
-        <a href="#ofertas" class="nav__link">Ofertas</a>
+        <a href="software-leasing/" class="nav__link nav__link--accent">Software Leasing</a>
         <a href="#servicios" class="nav__link">Servicios</a>
+        <a href="#soluciones" class="nav__link">Soluciones</a>
         <a href="#nosotros" class="nav__link">Nosotros</a>
         <a href="#proceso" class="nav__link">Proceso</a>
-        <a href="#contacto" class="nav__link nav__cta">Contáctanos</a>
+        <a href="#contacto" class="nav__link nav__cta">Cotiza tu proyecto</a>
       </nav>
 
       <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
@@ -42,25 +43,23 @@
     <section class="hero">
       <div class="container hero__inner">
         <div class="hero__content">
-          <span class="pill">Fábrica de software</span>
+          <span class="pill">Fábrica de software · Software Leasing</span>
           <h1 class="hero__title">
-            Convertimos tus ideas en
-            <span class="text-gradient">soluciones digitales</span>
-            que escalan.
+            Tu software a medida.
+            <span class="hero__title-accent text-gradient">Tu inversión a tu ritmo.</span>
           </h1>
           <p class="hero__text">
-            En SystemBe entendemos lo que tu negocio necesita y lo convertimos en
-            software a la medida. Trabajamos de forma ágil, con un equipo
-            especializado que cuida cada detalle para entregar calidad de principio a fin.
+            Desarrollamos el software que tu empresa necesita, mediante un modelo de
+            arrendamiento con opción a compra, sin grandes inversiones iniciales.
           </p>
           <div class="hero__actions">
-            <a href="#contacto" class="btn btn--primary">Iniciar un proyecto</a>
-            <a href="#servicios" class="btn btn--ghost">Ver servicios</a>
+            <a href="#contacto" class="btn btn--navy">Cotiza tu proyecto</a>
+            <a href="#leasing" class="btn btn--ghost">Conoce Software Leasing</a>
           </div>
           <div class="hero__stats">
-            <div class="stat"><span class="stat__num">Ágil</span><span class="stat__label">Metodología</span></div>
             <div class="stat"><span class="stat__num">100%</span><span class="stat__label">A la medida</span></div>
-            <div class="stat"><span class="stat__num">MX</span><span class="stat__label">& más mercados</span></div>
+            <div class="stat"><span class="stat__num">Flexible</span><span class="stat__label">Pagos periódicos</span></div>
+            <div class="stat"><span class="stat__num">Opcional</span><span class="stat__label">Compra final</span></div>
           </div>
         </div>
         <div class="hero__visual" aria-hidden="true">
@@ -68,8 +67,8 @@
             <div class="code-dots"><span></span><span></span><span></span></div>
             <pre class="code"><code><span class="c-key">const</span> systembe = {
   <span class="c-prop">calidad</span>: <span class="c-str">'permanente'</span>,
-  <span class="c-prop">enfoque</span>: <span class="c-str">'ágil'</span>,
-  <span class="c-prop">escala</span>: <span class="c-str">'sin límites'</span>,
+  <span class="c-prop">modelo</span>: <span class="c-str">'leasing'</span>,
+  <span class="c-prop">pagos</span>: <span class="c-str">'a tu ritmo'</span>,
   <span class="c-prop">deploy</span>: () => <span class="c-str">'🚀'</span>,
 };</code></pre>
           </div>
@@ -79,40 +78,106 @@
       </div>
     </section>
 
-    <!-- ===== Carrusel de ofertas ===== -->
-    <section class="section carousel-section" id="ofertas">
+    <!-- ===== Software Leasing ===== -->
+    <section class="section section--alt" id="leasing">
       <div class="container">
         <div class="section__head">
-          <span class="eyebrow">Promociones</span>
-          <h2 class="section__title">Ofertas del momento</h2>
+          <span class="eyebrow">Una nueva forma de adquirir tecnología</span>
+          <h2 class="section__title">SystemBe Software Leasing</h2>
+          <p class="lease-tagline">Custom Software · Lease-to-Own</p>
+          <p class="section__subtitle">
+            Desarrollamos soluciones tecnológicas exclusivas para tu empresa, con un modelo de
+            arrendamiento flexible que te permite adquirir el software al finalizar el periodo contratado.
+          </p>
         </div>
 
-        <div class="carousel" id="carousel" aria-roledescription="carrusel" aria-label="Ofertas de SystemBe">
-          <div class="carousel__viewport">
-            <div class="carousel__track" id="carouselTrack">
-              <div class="carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="1 de 1">
-                <a href="#contacto" aria-label="Ver oferta Feria de Emprendimiento">
-                  <img src="assets/img/oferta_feria.jpg" alt="Especial Feria de Emprendimiento: página de una sola sección $3,500, varias secciones $5,000, tienda en línea $7,500. Entrega en 24 a 72 horas; hosting, dominio y soporte incluidos por un año." loading="lazy" />
-                </a>
-              </div>
-              <!-- Agrega más slides aquí duplicando .carousel__slide con otra imagen -->
-            </div>
-          </div>
+        <div class="lease-grid">
+          <article class="lease-item">
+            <span class="lease-item__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg></span>
+            <h3 class="lease-item__title">Desarrollo personalizado</h3>
+            <p class="lease-item__text">El software se adapta a tu negocio, no tu negocio al software.</p>
+          </article>
+          <article class="lease-item">
+            <span class="lease-item__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3"/><path d="M21 11h-5a2 2 0 0 0 0 4h5z"/></svg></span>
+            <h3 class="lease-item__title">Menor inversión inicial</h3>
+            <p class="lease-item__text">Distribuye el costo de tu proyecto mediante pagos periódicos.</p>
+          </article>
+          <article class="lease-item">
+            <span class="lease-item__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3z"/><path d="M3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg></span>
+            <h3 class="lease-item__title">Acompañamiento tecnológico</h3>
+            <p class="lease-item__text">Soporte, mantenimiento y actualizaciones conforme a tu plan.</p>
+          </article>
+          <article class="lease-item">
+            <span class="lease-item__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="M10.7 12.3L21 2"/><path d="M16 7l3 3"/><path d="M18.5 4.5l2 2"/></svg></span>
+            <h3 class="lease-item__title">Opción de compra</h3>
+            <p class="lease-item__text">Adquiere los derechos sobre tu software conforme a las condiciones del contrato.</p>
+          </article>
+          <article class="lease-item">
+            <span class="lease-item__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 7l-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span>
+            <h3 class="lease-item__title">Escalabilidad</h3>
+            <p class="lease-item__text">Incorpora funcionalidades conforme crece tu empresa.</p>
+          </article>
+          <article class="lease-item">
+            <span class="lease-item__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/><path d="M9 16l2 2 4-4"/></svg></span>
+            <h3 class="lease-item__title">Planes flexibles</h3>
+            <p class="lease-item__text">Plazos adaptados al alcance y necesidades de cada proyecto.</p>
+          </article>
+        </div>
 
-          <button class="carousel__btn carousel__btn--prev" id="carouselPrev" aria-label="Anterior" hidden>
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
-          </button>
-          <button class="carousel__btn carousel__btn--next" id="carouselNext" aria-label="Siguiente" hidden>
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
-          </button>
+        <div class="lease-cta">
+          <a href="#contacto" class="btn btn--navy">Cotiza tu proyecto</a>
+          <a href="software-leasing/" class="btn btn--ghost">Conoce el modelo completo</a>
+        </div>
+      </div>
+    </section>
 
-          <div class="carousel__dots" id="carouselDots" aria-label="Selector de diapositivas"></div>
+    <!-- ===== Modalidades de contratación ===== -->
+    <section class="section" id="modalidades">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Modalidades de contratación</span>
+          <h2 class="section__title">Elige cómo quieres adquirir tu software</h2>
+          <p class="section__subtitle">
+            Mantenemos el desarrollo tradicional y sumamos el arrendamiento con opción a compra,
+            para que elijas el modelo que mejor se adapta a tu empresa.
+          </p>
+        </div>
+
+        <div class="plans">
+          <article class="plan">
+            <span class="plan__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></span>
+            <h3 class="plan__title">SystemBe Development</h3>
+            <p class="plan__sub">Desarrollo tradicional</p>
+            <ul class="plan__list">
+              <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Software 100% personalizado</li>
+              <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Pago por proyecto o entregables</li>
+              <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Derechos conforme al contrato</li>
+              <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Implementación y capacitación</li>
+              <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Mantenimiento contratado por separado</li>
+            </ul>
+          </article>
+          <article class="plan plan--accent">
+            <span class="plan__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg></span>
+            <h3 class="plan__title">SystemBe Software Leasing</h3>
+            <p class="plan__sub">Arrendamiento con opción a compra</p>
+            <ul class="plan__list">
+              <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Software 100% personalizado</li>
+              <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Pagos periódicos</li>
+              <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Menor desembolso inicial</li>
+              <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Soporte y mantenimiento contratado</li>
+              <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Opción de adquisición final</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="lease-cta">
+          <a href="#contacto" class="btn btn--navy">Cotiza tu proyecto</a>
         </div>
       </div>
     </section>
 
     <!-- ===== Servicios ===== -->
-    <section class="section" id="servicios">
+    <section class="section section--alt" id="servicios">
       <div class="container">
         <div class="section__head">
           <span class="eyebrow">Lo que hacemos</span>
@@ -162,6 +227,75 @@
       </div>
     </section>
 
+    <!-- ===== Soluciones ===== -->
+    <section class="section" id="soluciones">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Soluciones empresariales</span>
+          <h2 class="section__title">¿Qué necesita resolver tu empresa?</h2>
+          <p class="section__subtitle">
+            Desarrollamos a la medida soluciones para las áreas clave de tu operación.
+            Cada una se construye a partir de tus procesos, no es un producto genérico.
+          </p>
+        </div>
+
+        <div class="biz-grid">
+          <div class="biz-item">
+            <span class="biz-item__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H8a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7z"/><path d="M15 2v5h5"/><path d="M4 7v13a2 2 0 0 0 2 2h10"/></svg></span>
+            <span class="biz-item__title">Gestión documental</span>
+          </div>
+          <div class="biz-item">
+            <span class="biz-item__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg></span>
+            <span class="biz-item__title">Inventarios y almacenes</span>
+          </div>
+          <div class="biz-item">
+            <span class="biz-item__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21v-1a6 6 0 0 1 12 0v1"/><path d="M16 4a4 4 0 0 1 0 8"/><path d="M22 21v-1a6 6 0 0 0-4-5.7"/></svg></span>
+            <span class="biz-item__title">Recursos humanos</span>
+          </div>
+          <div class="biz-item">
+            <span class="biz-item__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M7 21h10"/><path d="M4 7h16"/><path d="M4 7l-3 7a3 3 0 0 0 6 0z"/><path d="M20 7l-3 7a3 3 0 0 0 6 0z"/></svg></span>
+            <span class="biz-item__title">Gestión jurídica</span>
+          </div>
+          <div class="biz-item">
+            <span class="biz-item__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 2-1.6L22 7H6"/></svg></span>
+            <span class="biz-item__title">Comercio electrónico</span>
+          </div>
+          <div class="biz-item">
+            <span class="biz-item__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 6-6"/><path d="M16 7h4v4"/></svg></span>
+            <span class="biz-item__title">Inteligencia de negocios</span>
+          </div>
+          <div class="biz-item">
+            <span class="biz-item__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg></span>
+            <span class="biz-item__title">Citas y reservaciones</span>
+          </div>
+          <div class="biz-item">
+            <span class="biz-item__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></svg></span>
+            <span class="biz-item__title">Administración empresarial</span>
+          </div>
+          <div class="biz-item">
+            <span class="biz-item__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M9 14l2 2 4-4"/></svg></span>
+            <span class="biz-item__title">Seguimiento de procesos</span>
+          </div>
+          <div class="biz-item">
+            <span class="biz-item__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><circle cx="12" cy="11" r="3"/><path d="M7 20a5 5 0 0 1 10 0"/><path d="M8 2v4"/><path d="M16 2v4"/></svg></span>
+            <span class="biz-item__title">Gestión de clientes (CRM)</span>
+          </div>
+          <div class="biz-item">
+            <span class="biz-item__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15l2 2 4-4"/></svg></span>
+            <span class="biz-item__title">Expedientes electrónicos</span>
+          </div>
+          <div class="biz-item">
+            <span class="biz-item__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-6 5-9 6-9s-1 7 1 7 3-4 4-4-1 4 1 4 3-2 3-2"/><path d="M3 21h18"/></svg></span>
+            <span class="biz-item__title">Firma electrónica</span>
+          </div>
+        </div>
+
+        <p class="biz-note">
+          ¿No ves lo que necesitas? <a href="#contacto">Cuéntanos tu caso</a> y lo diseñamos contigo.
+        </p>
+      </div>
+    </section>
+
     <!-- ===== Misión / Visión ===== -->
     <section class="section section--alt" id="nosotros">
       <div class="container">
@@ -174,19 +308,19 @@
           <article class="mv-card">
             <div class="mv-card__badge">Misión</div>
             <p class="mv-card__text">
-              Desarrollar soluciones de software confiables, innovadoras y escalables que
-              transformen las necesidades de nuestros clientes en herramientas digitales
-              eficientes, mediante procesos ágiles, talento especializado y un compromiso
-              permanente con la calidad y la mejora continua.
+              Desarrollar soluciones de software confiables, innovadoras y escalables, adaptadas a
+              las necesidades de nuestros clientes, facilitando el acceso a la tecnología mediante
+              modelos flexibles de contratación y adquisición, con un compromiso permanente con la
+              calidad, la eficiencia y la mejora continua.
             </p>
           </article>
           <article class="mv-card mv-card--accent">
             <div class="mv-card__badge">Visión</div>
             <p class="mv-card__text">
-              Ser una fábrica de software reconocida por convertir ideas y desafíos de negocio
-              en soluciones tecnológicas de alto valor, consolidándonos como un aliado
-              estratégico para la transformación digital de organizaciones en México y otros
-              mercados.
+              Consolidarnos como una fábrica de software referente en México y otros mercados,
+              reconocida por transformar las necesidades de las organizaciones en soluciones
+              tecnológicas de alto valor y por impulsar modelos innovadores de desarrollo,
+              arrendamiento y adquisición de software a la medida.
             </p>
           </article>
         </div>
@@ -208,26 +342,41 @@
           <h2 class="section__title">Un proceso ágil, claro y transparente</h2>
         </div>
 
-        <ol class="steps">
+        <ol class="steps steps--wrap">
           <li class="step">
             <span class="step__num">01</span>
             <h3 class="step__title">Descubrimos</h3>
-            <p class="step__text">Entendemos tu negocio, tus objetivos y tus retos para definir el rumbo correcto.</p>
+            <p class="step__text">Analizamos las necesidades, objetivos y procesos de tu negocio.</p>
           </li>
           <li class="step">
             <span class="step__num">02</span>
             <h3 class="step__title">Diseñamos</h3>
-            <p class="step__text">Planeamos la arquitectura y la experiencia pensando en escalar desde el día uno.</p>
+            <p class="step__text">Definimos la solución tecnológica y su alcance funcional.</p>
           </li>
           <li class="step">
             <span class="step__num">03</span>
-            <h3 class="step__title">Construimos</h3>
-            <p class="step__text">Desarrollamos en ciclos ágiles con entregas frecuentes y visibles.</p>
+            <h3 class="step__title">Personalizamos tu inversión</h3>
+            <p class="step__text">Presentamos una propuesta económica bajo el modelo de adquisición directa o Software Leasing.</p>
           </li>
           <li class="step">
             <span class="step__num">04</span>
+            <h3 class="step__title">Construimos</h3>
+            <p class="step__text">Desarrollamos el software mediante metodologías ágiles.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">05</span>
+            <h3 class="step__title">Implementamos</h3>
+            <p class="step__text">Ponemos en operación la solución y capacitamos a tus usuarios.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">06</span>
             <h3 class="step__title">Evolucionamos</h3>
-            <p class="step__text">Damos soporte y mejoramos de forma continua para mantener el valor en el tiempo.</p>
+            <p class="step__text">Proporcionamos soporte, mantenimiento y mejoras contratadas.</p>
+          </li>
+          <li class="step step--accent">
+            <span class="step__num">07</span>
+            <h3 class="step__title">Tú decides</h3>
+            <p class="step__text">Al finalizar el arrendamiento, puedes ejercer la opción de compra o renovar el servicio, conforme al contrato.</p>
           </li>
         </ol>
       </div>
@@ -238,9 +387,9 @@
       <div class="container">
         <div class="section__head">
           <span class="eyebrow">Hablemos</span>
-          <h2 class="section__title">¿Tienes una idea? Hagámosla realidad.</h2>
+          <h2 class="section__title">Cuéntanos qué software necesitas</h2>
           <p class="section__subtitle">
-            Cuéntanos sobre tu proyecto y te contactamos a la brevedad.
+            Te preparamos una propuesta personalizada, en adquisición directa o Software Leasing.
           </p>
         </div>
 
@@ -266,29 +415,53 @@
 
           <!-- Formulario -->
           <form class="contact__form" id="contactForm" novalidate>
-            <div class="field">
-              <label for="nombre">Nombre *</label>
-              <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre" />
+            <div class="field-row">
+              <div class="field">
+                <label for="nombre">Nombre *</label>
+                <input type="text" id="nombre" name="nombre" required autocomplete="name" placeholder="Nombre completo" />
+              </div>
+              <div class="field">
+                <label for="empresa">Empresa</label>
+                <input type="text" id="empresa" name="empresa" autocomplete="organization" placeholder="Nombre de la empresa" />
+              </div>
             </div>
             <div class="field-row">
               <div class="field">
-                <label for="email">Correo *</label>
-                <input type="email" id="email" name="email" required placeholder="tucorreo@empresa.com" />
+                <label for="email">Correo electrónico *</label>
+                <input type="email" id="email" name="email" required autocomplete="email" placeholder="correo@empresa.com" />
               </div>
               <div class="field">
                 <label for="telefono">Teléfono</label>
-                <input type="tel" id="telefono" name="telefono" placeholder="Opcional" />
+                <input type="tel" id="telefono" name="telefono" autocomplete="tel" placeholder="Teléfono de contacto" />
               </div>
             </div>
+            <fieldset class="field field--choices">
+              <legend>¿Qué modalidad te interesa?</legend>
+              <label class="choice"><input type="radio" name="modalidad" value="Software Leasing" checked /> <span>Software Leasing (arrendamiento con opción a compra)</span></label>
+              <label class="choice"><input type="radio" name="modalidad" value="Adquisición directa" /> <span>Adquisición directa</span></label>
+              <label class="choice"><input type="radio" name="modalidad" value="Necesito asesoría para decidir" /> <span>Necesito asesoría para decidir</span></label>
+            </fieldset>
             <div class="field">
-              <label for="empresa">Empresa</label>
-              <input type="text" id="empresa" name="empresa" placeholder="Opcional" />
+              <label for="presupuesto">Presupuesto estimado mensual</label>
+              <select id="presupuesto" name="presupuesto">
+                <option value="">Selecciona un rango</option>
+                <option>Menos de $5,000 MXN</option>
+                <option>$5,000 – $10,000 MXN</option>
+                <option>$10,000 – $25,000 MXN</option>
+                <option>$25,000 – $50,000 MXN</option>
+                <option>Más de $50,000 MXN</option>
+                <option>Aún no lo sé</option>
+              </select>
             </div>
             <div class="field">
-              <label for="mensaje">Cuéntanos sobre tu proyecto *</label>
-              <textarea id="mensaje" name="mensaje" rows="4" required placeholder="¿Qué necesitas construir o automatizar?"></textarea>
+              <label for="mensaje">¿Qué necesitas resolver? *</label>
+              <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Cuéntanos sobre los procesos que deseas digitalizar…"></textarea>
             </div>
-            <button type="submit" class="btn btn--primary btn--block">Enviar mensaje</button>
+            <label class="choice choice--privacy">
+              <input type="checkbox" id="privacidad" name="privacidad" value="Aceptado" required />
+              <span>He leído y acepto el <a href="aviso-de-privacidad/" target="_blank" rel="noopener">aviso de privacidad</a>.</span>
+            </label>
+            <button type="submit" class="btn btn--navy btn--block">Solicitar propuesta personalizada</button>
             <p class="form__note" id="formNote" role="status" aria-live="polite"></p>
           </form>
         </div>
@@ -307,7 +480,9 @@
       <img src="assets/img/logo_full.png" alt="SystemBe" class="footer__logo" />
       <p class="footer__tagline">Fábrica de software · México</p>
       <nav class="footer__nav">
+        <a href="software-leasing/">Software Leasing</a>
         <a href="#servicios">Servicios</a>
+        <a href="#soluciones">Soluciones</a>
         <a href="#nosotros">Nosotros</a>
         <a href="#proceso">Proceso</a>
         <a href="#contacto">Contacto</a>
@@ -319,10 +494,10 @@
         <span class="footer__sep">·</span>
         <a href="https://systembe.tech">systembe.tech</a>
       </p>
-      <p class="footer__copy">© <span id="year"></span> SystemBe. Todos los derechos reservados.</p>
+      <p class="footer__copy">© <span id="year"></span> SystemBe. Todos los derechos reservados. · <a href="aviso-de-privacidad/">Aviso de privacidad</a></p>
     </div>
   </footer>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=20261210e"></script>
 </body>
 </html>

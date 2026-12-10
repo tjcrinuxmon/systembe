@@ -115,6 +115,8 @@ if (form) {
       telefono: form.telefono.value.trim(),
       empresa: form.empresa.value.trim(),
       mensaje: form.mensaje.value.trim(),
+      modalidad: (form.querySelector('input[name="modalidad"]:checked') || {}).value || '',
+      presupuesto: form.presupuesto ? form.presupuesto.value : '',
     };
 
     if (!data.nombre || !data.email || !data.mensaje) {
@@ -127,6 +129,11 @@ if (form) {
       note.classList.add('is-err');
       return;
     }
+    if (form.privacidad && !form.privacidad.checked) {
+      note.textContent = 'Para continuar, acepta el aviso de privacidad.';
+      note.classList.add('is-err');
+      return;
+    }
 
     // Opción A: envío directo con Formspree (si hay endpoint configurado)
     if (FORMSPREE_ENDPOINT) {
@@ -135,7 +142,8 @@ if (form) {
         const payload = new FormData(form);
         // Asunto personalizado que verás en tu bandeja de entrada
         const conEmpresa = data.empresa ? ` (${data.empresa})` : '';
-        payload.set('_subject', `🚀 Nuevo proyecto desde systembe.tech — ${data.nombre}${conEmpresa}`);
+        const conModalidad = data.modalidad ? ` · ${data.modalidad}` : '';
+        payload.set('_subject', `🚀 Nuevo proyecto desde systembe.tech — ${data.nombre}${conEmpresa}${conModalidad}`);
 
         const res = await fetch(FORMSPREE_ENDPOINT, {
           method: 'POST',
@@ -162,7 +170,9 @@ if (form) {
       `Nombre: ${data.nombre}\n` +
       `Correo: ${data.email}\n` +
       `Teléfono: ${data.telefono || '—'}\n` +
-      `Empresa: ${data.empresa || '—'}\n\n` +
+      `Empresa: ${data.empresa || '—'}\n` +
+      `Modalidad: ${data.modalidad || '—'}\n` +
+      `Presupuesto: ${data.presupuesto || '—'}\n\n` +
       `Mensaje:\n${data.mensaje}\n`;
     window.location.href =
       `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;

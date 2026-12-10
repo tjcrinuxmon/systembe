@@ -22,7 +22,7 @@ REMOTE_DIR="/var/www/html/systembe"   # destino: subcarpeta propia (no toca otro
 # ======================================
 
 # Archivos/carpetas a publicar (lista blanca: solo lo del sitio)
-INCLUDE=(index.html gracias.html assets README.md)
+INCLUDE=(index.html gracias.html software-leasing aviso-de-privacidad assets README.md)
 
 # Excluir siempre lo que no debe ir al servidor
 EXCLUDES=(--exclude ".git" --exclude ".gitignore" --exclude ".gitattributes" \
