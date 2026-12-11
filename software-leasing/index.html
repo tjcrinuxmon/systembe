@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/css/styles.css?v=20261210e" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20261210f" />
 </head>
 <body>
   <!-- ===== Header ===== -->
@@ -54,7 +54,7 @@
           </p>
           <div class="hero__actions">
             <a href="../#contacto" class="btn btn--navy">Cotiza tu proyecto</a>
-            <a href="#como-funciona" class="btn btn--ghost">¿Cómo funciona?</a>
+            <a href="#calculadora" class="btn btn--ghost">Calcula tu renta</a>
           </div>
           <div class="hero__stats">
             <div class="stat"><span class="stat__num">100%</span><span class="stat__label">A la medida</span></div>
@@ -119,8 +119,58 @@
       </div>
     </section>
 
+    <!-- ===== Calculadora ===== -->
+    <section class="section" id="calculadora">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">SystemBe Leasing Calculator</span>
+          <h2 class="section__title">Calcula tu renta mensual</h2>
+          <p class="section__subtitle">
+            Descubre cómo podrías distribuir la inversión en tu próximo proyecto tecnológico.
+          </p>
+        </div>
+
+        <div class="lc" id="leaseCalc">
+          <div class="lc__controls">
+            <div class="lc__field">
+              <div class="lc__label"><label for="lcMonto">Valor estimado del desarrollo</label><output id="lcMontoOut" for="lcMonto"></output></div>
+              <input type="range" id="lcMonto" class="lc__range" />
+            </div>
+
+            <div class="lc__field">
+              <div class="lc__label"><span id="lcPlazoLbl">Plazo de arrendamiento</span></div>
+              <div class="lc-seg" id="lcPlazos" role="group" aria-labelledby="lcPlazoLbl"></div>
+            </div>
+
+            <div class="lc__field">
+              <div class="lc__label"><label for="lcInicial">Pago inicial</label><output id="lcInicialOut" for="lcInicial"></output></div>
+              <input type="range" id="lcInicial" class="lc__range" />
+            </div>
+          </div>
+
+          <div class="lc__result" aria-live="polite">
+            <p class="lc__result-label">Renta mensual estimada, incluido soporte</p>
+            <p class="lc__amount"><span id="lcRenta"></span> <small>+ IVA</small></p>
+            <p class="lc__term" id="lcPlazoOut"></p>
+            <dl class="lc__rows">
+              <div><dt>Pago inicial</dt><dd id="lcPago0"></dd></div>
+              <div><dt>Soporte mensual incluido</dt><dd id="lcSoporte"></dd></div>
+              <div><dt>Opción de compra final</dt><dd id="lcCompra"></dd></div>
+            </dl>
+            <a href="../#contacto" class="btn btn--primary btn--block" id="lcCta">Solicitar propuesta con estos valores</a>
+          </div>
+        </div>
+
+        <p class="lc__legal">
+          Simulación ilustrativa con fines informativos. Montos en pesos mexicanos, más IVA.
+          No constituye una oferta ni una cotización; las condiciones finales se establecen en la
+          propuesta y el contrato correspondientes.
+        </p>
+      </div>
+    </section>
+
     <!-- ===== Cómo funciona ===== -->
-    <section class="section" id="como-funciona">
+    <section class="section section--alt" id="como-funciona">
       <div class="container">
         <div class="section__head">
           <span class="eyebrow">Cómo funciona</span>
@@ -168,7 +218,7 @@
     </section>
 
     <!-- ===== Modalidades de contratación ===== -->
-    <section class="section section--alt" id="modalidades">
+    <section class="section" id="modalidades">
       <div class="container">
         <div class="section__head">
           <span class="eyebrow">Modalidades de contratación</span>
@@ -243,6 +293,7 @@
     </div>
   </footer>
 
-  <script src="../assets/js/main.js?v=20261210e"></script>
+  <script src="../assets/js/main.js?v=20261210f"></script>
+  <script src="../assets/js/leasing-calc.js?v=20261210f"></script>
 </body>
 </html>

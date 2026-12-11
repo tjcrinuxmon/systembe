@@ -104,6 +104,32 @@ const CONTACT_EMAIL = 'contacto@systembe.tech';
 const form = document.getElementById('contactForm');
 const note = document.getElementById('formNote');
 
+// Si se llega desde la calculadora de leasing, se precargan modalidad, presupuesto y mensaje
+if (form) {
+  const q = new URLSearchParams(window.location.search);
+  if (q.get('leasing') === '1') {
+    const num = (k) => Number(q.get(k)) || 0;
+    const peso = (n) => '$' + Math.round(n).toLocaleString('es-MX');
+    const leasing = form.querySelector('input[name="modalidad"][value="Software Leasing"]');
+    if (leasing) leasing.checked = true;
+
+    const renta = num('renta');
+    if (form.presupuesto && renta) {
+      const r = renta < 5000 ? 1 : renta < 10000 ? 2 : renta < 25000 ? 3 : renta <= 50000 ? 4 : 5;
+      form.presupuesto.selectedIndex = r;
+    }
+    if (!form.mensaje.value) {
+      form.mensaje.value =
+        'Me interesa una propuesta de Software Leasing con estos valores de la calculadora:\n' +
+        `- Valor estimado del desarrollo: ${peso(num('monto'))}\n` +
+        `- Plazo: ${num('plazo')} meses\n` +
+        `- Pago inicial: ${num('inicial')}%\n` +
+        `- Renta mensual estimada: ${peso(renta)} + IVA\n\n` +
+        'Lo que necesito resolver: ';
+    }
+  }
+}
+
 if (form) {
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
