@@ -8,7 +8,7 @@ const LEASING = {
   monto: { min: 50000, max: 1000000, paso: 10000, inicial: 150000 },
   plazos: [12, 24, 36, 48],
   plazoInicial: 24,
-  pagoInicial: { min: 0, max: 30, paso: 5, inicial: 10 }, // porcentaje
+  pagoInicial: { min: 10, max: 30, paso: 5, inicial: 20 }, // porcentaje (nunca 0)
 };
 
 (function () {
